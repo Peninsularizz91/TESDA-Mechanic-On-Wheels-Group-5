@@ -19,3 +19,5 @@ TESDA "Mechanic-On-Wheels" Mobile-Responsive SPA Prototype built with Tailwind C
    * Live status tracking and radar animations.
    * Gear pop-up navigation featuring profile editing and transaction history shortcuts.
    * Real-time dispatch acceptance and job completion handlers.
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/peninsularizz91/tesda-mechanic-on-wheels-group-5?utm_source=readme&utm_medium=badge)
+[![Architecture diagram of peninsularizz91/tesda-mechanic-on-wheels-group-5](https://gitdiagram.com/peninsularizz91/tesda-mechanic-on-wheels-group-5/diagram.png)](https://gitdiagram.com/peninsularizz91/tesda-mechanic-on-wheels-group-5?utm_source=readme&utm_medium=picture)
